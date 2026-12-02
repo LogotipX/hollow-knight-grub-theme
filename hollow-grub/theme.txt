@@ -2,9 +2,10 @@ title-text: ""
 desktop-image: "wallpaper.png"
 #Boot menu
 + boot_menu {
-	left = 35%
+	left = 32%
 	top = 55%
-	width = 540
+#	width = 540
+	width = 720
 	height = 500
 
 	item_padding = 20
@@ -24,7 +25,7 @@ desktop-image: "wallpaper.png"
 + image {
 	file = "logo.png"
 	top = 9%
-	left = 20%
+	left = 25%
 }
 
 #Timeout
